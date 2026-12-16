@@ -11,7 +11,7 @@
     "chromadb-default-embed": "^2.13.2",
     "buffer": "^5.5.0||^6.0.0",
     "process": "^0.11.10",
-    "vite": "^5.2.10"
+    "vite": "^6.4.6"
   },
   "dependencies": {
     "chromadb": "link:../..",
